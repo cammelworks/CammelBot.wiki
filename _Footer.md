@@ -1,1 +1,1 @@
-Back to Home(https://github.com/cammelworks/CammelBot/wiki)
+Back to [Home](https://github.com/cammelworks/CammelBot/wiki)
