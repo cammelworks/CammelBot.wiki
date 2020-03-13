@@ -22,3 +22,5 @@ YamakatsuとKugiで共同制作することに
 あとはどこにdeployするかも考えなくては...
 
 [TwitterBotの作り方](https://qiita.com/yuki_bg/items/96a1608aa3f3225386b6)
+
+[TwitterAPIの申請](https://qiita.com/kngsym2018/items/2524d21455aac111cdee)
