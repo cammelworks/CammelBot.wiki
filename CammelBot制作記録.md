@@ -9,3 +9,16 @@ urlを用意する必要があるっぽい...??
 ```bash
 $ python3 run.py
 ```
+
+---
+
+(2020/3/13)
+
+YamakatsuとKugiで共同制作することに
+
+`time` もしくは、 `今何時`で今の時間を通知してくれるようにできた。
+
+次はBotからツイート🐦できるようにしたい。
+あとはどこにdeployするかも考えなくては...
+
+[TwitterBotの作り方](https://qiita.com/yuki_bg/items/96a1608aa3f3225386b6)
