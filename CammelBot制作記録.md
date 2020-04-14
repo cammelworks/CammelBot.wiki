@@ -24,3 +24,13 @@ YamakatsuとKugiで共同制作することに
 [TwitterBotの作り方](https://qiita.com/yuki_bg/items/96a1608aa3f3225386b6)
 
 [TwitterAPIの申請](https://qiita.com/kngsym2018/items/2524d21455aac111cdee)
+
+---
+
+(2020/4/14)
+
+Herokuの無料プランでHerokuサーバーにDeploy完了!!
+
+現在の機能
+- `あ` -> `test`
+- `time` or `今何時` -> `[Year Date] [Hour]時[Minute]分[Second]秒です`
