@@ -34,3 +34,4 @@ Herokuの無料プランでHerokuサーバーにDeploy完了!!
 現在の機能
 - `あ` -> `test`
 - `time` or `今何時` -> `[Year Date] [Hour]時[Minute]分[Second]秒です`
+- その他はオウム返し🦜
